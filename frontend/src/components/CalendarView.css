@@ -1,0 +1,238 @@
+/* CalendarView.css */
+.calendar-container {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  margin: 20px;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.calendar-header h2 {
+  color: #2d3748;
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.calendar-controls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.btn-calendar {
+  padding: 8px 16px;
+  border: 2px solid #667eea;
+  background: white;
+  color: #667eea;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-calendar:hover {
+  background: #667eea;
+  color: white;
+}
+
+.btn-calendar.today {
+  border-color: #48bb78;
+  color: #48bb78;
+}
+
+.btn-calendar.today:hover {
+  background: #48bb78;
+  color: white;
+}
+
+.view-selector {
+  display: flex;
+  background: #f7fafc;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.view-selector button {
+  padding: 8px 16px;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  color: #718096;
+  transition: all 0.3s;
+}
+
+.view-selector button.active {
+  background: white;
+  color: #667eea;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.view-selector button:hover:not(.active) {
+  color: #4a5568;
+}
+
+.calendar-wrapper {
+  margin-bottom: 25px;
+}
+
+/* Estilos para react-big-calendar */
+.rbc-calendar {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.rbc-header {
+  padding: 12px 3px;
+  font-weight: 600;
+  color: #4a5568;
+  background: #f7fafc;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.rbc-today {
+  background-color: #ebf8ff;
+}
+
+.rbc-current-time-indicator {
+  background-color: #f56565;
+}
+
+.rbc-event {
+  padding: 4px 8px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.rbc-selected {
+  background-color: rgba(102, 126, 234, 0.1);
+}
+
+.rbc-toolbar {
+  margin-bottom: 20px;
+}
+
+.rbc-toolbar button {
+  color: #4a5568;
+  border: 2px solid #e2e8f0;
+  background: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.rbc-toolbar button:hover {
+  background: #f7fafc;
+  border-color: #cbd5e0;
+}
+
+.rbc-toolbar button.rbc-active {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.rbc-agenda-view table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.rbc-agenda-view table thead {
+  background: #f7fafc;
+}
+
+.rbc-agenda-view table th,
+.rbc-agenda-view table td {
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+/* Leyenda */
+.calendar-legend {
+  padding-top: 20px;
+  border-top: 1px solid #eaeaea;
+}
+
+.legend-title {
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #4a5568;
+}
+
+.legend-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.legend-color {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.calendar-loading {
+  text-align: center;
+  padding: 60px;
+  color: #718096;
+  font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .calendar-container {
+    padding: 15px;
+    margin: 10px;
+  }
+  
+  .calendar-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  
+  .calendar-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  .legend-items {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .rbc-toolbar-label {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+  }
+  
+  .rbc-toolbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .rbc-toolbar button {
+    padding: 6px 12px;
+    font-size: 0.9rem;
+  }
+}

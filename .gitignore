@@ -1,0 +1,22 @@
+# Ignorar dependencias
+backend/node_modules/
+frontend/node_modules/
+
+# Ignorar archivos de lock
+backend/package-lock.json
+frontend/package-lock.json
+
+# Ignorar archivos de cache y temporales
+backend/.cache/
+frontend/.cache/
+
+# Ignorar archivos de prueba
+backend/test.js
+
+
+# Ignorar logs
+*.log
+
+# Ignorar compilaciones o builds
+dist/
+build/
